@@ -1,10 +1,7 @@
-"""This is a test Python program.
-Written by Al Sweigart al@inventwithpython.com
-
-This program was designed for Python 3, not Python 2.
-"""
-
-def say_hello():
-    """This function prints hello.
-    It does not return anything."""
-print('Hello!')
+print('Enter your name =')
+name = input()
+print('Enter your score =')
+score = int(input())
+print('His name is student '+ name + ' of class 10th')
+print('Current score is ' + str(score))
+print('Next exam his score will be ' + str(score + 5))
