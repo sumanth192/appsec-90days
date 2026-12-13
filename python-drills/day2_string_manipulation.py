@@ -33,6 +33,8 @@ print('My name is %s. I am %s years old.' % (name, age))"""
 age = 10
 print('My name is {}. I am {} years old.' .format(name, age))"""
 
-name = "sum"
+"""name = "sum"
 age = 10
-print('My name is {0}. I am {1} years old.' .format(name, age))
+print('My name is {0}. I am {1} years old.' .format(name, age))"""
+
+print("Hello")
