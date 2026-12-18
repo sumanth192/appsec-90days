@@ -6,7 +6,7 @@ A practical HTTP reference for web application security testing, API pentesting,
 
 ## 1. HTTP Request and Response Structure
 
-An HTTP request consists of:
+An HTTP request consists of
 
 1. Request line
 2. Headers
