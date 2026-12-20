@@ -37,10 +37,9 @@ print('My name is {}. I am {} years old.' .format(name, age))"""
 age = 10
 print('My name is {0}. I am {1} years old.' .format(name, age))"""
 
-<<<<<<< HEAD
+"""
 word = "hiya"
 print(word*3)
-=======
-"""print("Hello World!")"""
+print("Hello World!")
 print("Hello World")
->>>>>>> f3a06825b4c2bd7779696642e409abb1a754f0f8
+"""
