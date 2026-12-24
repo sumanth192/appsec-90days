@@ -36,4 +36,4 @@ Configure Browser's proxy to route traffic through Burp.
 
 Note: Turn the manual proxy off when Burp is closed, or your internet will break.
 
-Now you are ready to intercept HTTPS traffic.
+Now you are ready to intercept HTTPS traffic.*
