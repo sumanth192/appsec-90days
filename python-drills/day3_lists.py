@@ -41,3 +41,4 @@ print(items)                            # 8. Print the finished lists
 a = 5
 b = 6
 print(a+b)
+print(a+b)
