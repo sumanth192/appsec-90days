@@ -43,3 +43,5 @@ print(word*3)
 print("Hello World!")
 print("Hello World")
 """
+
+"""3"""
